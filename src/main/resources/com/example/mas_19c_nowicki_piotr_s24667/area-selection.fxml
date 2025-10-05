@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="546.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.AreaSelectionController">
+   <children>
+      <Button fx:id="fightButton" disable="true" layoutX="43.0" layoutY="452.0" mnemonicParsing="false" onAction="#onFightButtonClick" prefHeight="25.0" prefWidth="214.0" text="Fight" />
+      <Label layoutX="112.0" layoutY="14.0" text="Select area">
+         <font>
+            <Font size="16.0" />
+         </font></Label>
+      <TableView fx:id="enemiesTableView" layoutX="22.0" layoutY="116.0" prefHeight="278.0" prefWidth="257.0">
+        <columns>
+          <TableColumn fx:id="nameColumn" prefWidth="108.0" text="Name" />
+          <TableColumn fx:id="DMGColumn" prefWidth="85.0" text="DMG" />
+            <TableColumn fx:id="HPColumn" prefWidth="63.0" text="HP" />
+        </columns>
+      </TableView>
+      <Label fx:id="requiredLevelLabel" layoutX="35.0" layoutY="394.0">
+         <font>
+            <Font size="16.0" />
+         </font></Label>
+      <Label fx:id="requiredPartySizeLabel" layoutX="74.0" layoutY="419.0">
+         <font>
+            <Font size="16.0" />
+         </font></Label>
+      <ChoiceBox fx:id="areaChoiceBox" layoutX="75.0" layoutY="39.0" prefWidth="150.0" />
+      <Label layoutX="22.0" layoutY="85.0" text="Enemies in area">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </Label>
+      <Button fx:id="backButton" layoutX="43.0" layoutY="484.0" mnemonicParsing="false" onAction="#onBackButtonClick" prefHeight="25.0" prefWidth="214.0" text="Back" />
+      <Button fx:id="cancelButton" layoutX="43.0" layoutY="515.0" mnemonicParsing="false" onAction="#onCancelButtonClick" prefHeight="25.0" prefWidth="214.0" text="Cancel" />
+   </children>
+</AnchorPane>

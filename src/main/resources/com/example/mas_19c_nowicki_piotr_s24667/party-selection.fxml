@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ChoiceBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="543.0" prefWidth="300.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.PartySelectionController">
+   <children>
+      <Button layoutX="43.0" layoutY="379.0" mnemonicParsing="false" onAction="#onCreatePartyButtonClick" prefHeight="25.0" prefWidth="214.0" text="Create party" />
+     <Button fx:id="deletePartyButton" alignment="BOTTOM_CENTER" disable="true" layoutX="43.0" layoutY="410.0" onAction="#onDeletePartyButtonClick" prefHeight="25.0" prefWidth="214.0" text="Delete party" />
+   
+              <Label fx:id="selectParty" layoutX="9.0" layoutY="2.0" text="Select party" textAlignment="CENTER" translateX="100.0">
+         <font>
+            <Font size="16.0" />
+         </font></Label>
+      <Label fx:id="partyName" layoutX="14.0" layoutY="63.0" prefHeight="30.0" prefWidth="163.0" textAlignment="CENTER">
+         <font>
+            <Font size="20.0" />
+         </font></Label>
+      <TableView fx:id="partyMemberInfoTable" layoutY="93.0" prefHeight="278.0" prefWidth="300.0">
+        <columns>
+          <TableColumn fx:id="nameColumn" prefWidth="108.0" text="Name" />
+          <TableColumn fx:id="classColumn" text="Class" />
+            <TableColumn fx:id="levelColumn" minWidth="6.0" prefWidth="57.0" text="Level" />
+            <TableColumn fx:id="HPColumn" prefWidth="54.0" text="HP" />
+        </columns>
+      </TableView>
+      <Button fx:id="manageCharactersButton" alignment="BOTTOM_CENTER" disable="true" layoutX="43.0" layoutY="444.0" onAction="#onManageCharactersButtonClick" prefHeight="25.0" prefWidth="214.0" text="Manage characters" />
+      <Button fx:id="continueButton" alignment="BOTTOM_CENTER" disable="true" layoutX="43.0" layoutY="475.0" onAction="#onContinueButtonClick" prefHeight="25.0" prefWidth="214.0" text="Continue" />
+      <Button alignment="BOTTOM_CENTER" layoutX="43.0" layoutY="504.0" onAction="#onCancelButtonClick" prefHeight="25.0" prefWidth="214.0" text="Cancel" />
+      <ChoiceBox fx:id="partySelectionChoiceBox" layoutX="75.0" layoutY="27.0" prefWidth="150.0" />
+      <Label fx:id="goldLabel" layoutX="189.0" layoutY="63.0" prefHeight="30.0" prefWidth="101.0" textAlignment="CENTER" />
+   </children>
+</AnchorPane>

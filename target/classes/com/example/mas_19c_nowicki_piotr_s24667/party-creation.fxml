@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="130.0" prefWidth="476.0" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="controllers.CreatePartyController">
+   <children>
+      <Button fx:id="cancelButton" layoutX="354.0" layoutY="91.0" mnemonicParsing="false" onAction="#onCancelButtonClick" prefHeight="25.0" prefWidth="108.0" text="Cancel" />
+   
+              <Label fx:id="PreviouslyUsedParty" layoutX="-86.0" layoutY="22.0" text="Input party name here" translateX="100.0">
+         <font>
+            <Font size="16.0" />
+         </font></Label>
+      <Button fx:id="createPartyButton" disable="true" layoutX="238.0" layoutY="91.0" mnemonicParsing="false" onAction="#onCreatePartyButtonClick" prefHeight="25.0" prefWidth="108.0" text="Create party" />
+      <TextField fx:id="nameTextField" layoutX="14.0" layoutY="47.0" prefHeight="36.0" prefWidth="276.0">
+         <font>
+            <Font size="16.0" />
+         </font>
+      </TextField>
+   </children>
+</AnchorPane>
